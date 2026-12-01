@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="ru">
@@ -200,3 +201,207 @@
     <script src="script.js"></script>
 </body>
 </html>
+=======
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Studio — Салон красоты</title>
+    <meta name="description" content="Beauty Studio — салон красоты. Маникюр, стрижки, окрашивание и уход за собой.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">BEAUTY<span>.</span></a>
+
+            <nav class="navigation">
+                <a href="#services">Услуги</a>
+                <a href="#about">О салоне</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+           <button type="button" class="header-button" id="openBookingHeader">
+    Записаться
+</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">BEAUTY STUDIO · САЛОН КРАСОТЫ</p>
+
+                <h1>Твоя красота —<br>наше <span>искусство.</span></h1>
+
+                <p class="hero-description">
+                    Пространство красоты, заботы и вдохновения.
+                    Позволь себе немного больше внимания.
+                </p>
+
+                <div class="hero-buttons">
+                    <button type="button" class="button button-primary" id="openBooking">
+    Записаться на услугу
+</button>
+                    <a href="#services" class="button button-outline">Наши услуги</a>
+                </div>
+
+                <div class="hero-note">
+                    <span></span> Место, где начинается твоя красота
+                </div>
+            </div>
+        </section>
+
+        <section class="services section" id="services">
+            <div class="container">
+                <p class="eyebrow">ЧТО МЫ ПРЕДЛАГАЕМ</p>
+                <h2>Услуги <span>с заботой</span></h2>
+                <p class="section-description">
+                    Подчеркнём твою индивидуальность и поможем почувствовать себя прекрасно.
+                </p>
+
+                <div class="service-grid">
+                    <article class="service-card">
+                        <span class="service-number">01</span>
+                        <h3>Маникюр</h3>
+                        <p>Аккуратный маникюр, стильное покрытие и забота о ногтях.</p>
+                        <span class="service-price">от 50 BYN</span>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="service-number">02</span>
+                        <h3>Стрижки</h3>
+                        <p>Современные формы и укладки, которые подходят именно тебе.</p>
+                        <span class="service-price">от 70 BYN</span>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="service-number">03</span>
+                        <h3>Окрашивание</h3>
+                        <p>Красивые оттенки и бережный подход к волосам.</p>
+                        <span class="service-price">от 120 BYN</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="container about-content">
+                <div>
+                    <p class="eyebrow">НЕМНОГО О НАС</p>
+                    <h2>Красота начинается<br>с <span>отношения к себе.</span></h2>
+                </div>
+
+                <p>
+                    Beauty Studio — уютное пространство, где каждая деталь
+                    создана для твоего комфорта. Мы любим своё дело,
+                    следим за тенденциями и внимательно относимся к каждому гостю.
+                </p>
+            </div>
+        </section>
+
+        <section class="gallery section" id="gallery">
+            <div class="container">
+                <p class="eyebrow">НАШ СТИЛЬ</p>
+                <h2>Атмосфера <span>Beauty Studio</span></h2>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-one">BEAUTY</div>
+                    <div class="gallery-item gallery-two">CARE</div>
+                    <div class="gallery-item gallery-three">STYLE</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacts section" id="contacts">
+            <div class="container contacts-content">
+                <p class="eyebrow">БУДЕМ РАДЫ ТЕБЯ ВИДЕТЬ</p>
+                <h2>Время уделить<br><span>внимание себе.</span></h2>
+                <p>Оставь заявку, и мы поможем выбрать удобное время.</p>
+                <a href="https://t.me/" class="button button-primary">Связаться с нами</a>
+                <p class="contact-note">Адрес и телефон салона можно добавить здесь.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <a href="#" class="logo">BEAUTY<span>.</span></a>
+            <p>© 2026 Beauty Studio. Демонстрационный проект.</p>
+        </div>
+    </footer>
+
+<!-- Окно онлайн-записи -->
+<div class="booking-overlay" id="bookingOverlay">
+    <div class="booking-modal">
+        <button class="booking-close" id="closeBooking" type="button">&times;</button>
+
+        <p class="eyebrow">BEAUTY STUDIO</p>
+        <h2>Онлайн-запись</h2>
+        <p class="booking-description">Выбери услугу, дату и удобное время.</p>
+
+        <form id="bookingForm">
+            <label for="bookingService">Услуга</label>
+            <select id="bookingService" required>
+                <option value="">Выбери услугу</option>
+                <option value="Маникюр">Маникюр</option>
+                <option value="Стрижка">Стрижка</option>
+                <option value="Окрашивание">Окрашивание</option>
+            </select>
+
+            <label for="bookingDate">Дата</label>
+            <input type="date" id="bookingDate" required>
+
+            <label for="bookingTime">Время</label>
+            <select id="bookingTime" required>
+                <option value="">Сначала выбери дату</option>
+            </select>
+
+            <label for="bookingName">Твоё имя</label>
+            <input type="text" id="bookingName" placeholder="Например, Анна" required>
+
+            <label for="bookingPhone">Телефон</label>
+            <input type="tel" id="bookingPhone" placeholder="+375 29 123 45 67" required>
+
+            <button type="submit" class="button button-primary booking-submit">
+                Подтвердить запись
+            </button>
+
+            <p id="bookingMessage" class="booking-message"></p>
+        </form>
+    </div>
+</div>
+
+<div class="success-overlay" id="successOverlay">
+    <div class="success-modal">
+        <button class="success-close" id="closeSuccess" type="button">&times;</button>
+
+        <div class="booking-success-icon">✓</div>
+
+        <h2>Вы записаны!</h2>
+        <p>Ваша запись успешно создана.</p>
+
+        <div class="booking-success-details">
+            <p><strong>Услуга:</strong> <span id="successService"></span></p>
+            <p><strong>Дата:</strong> <span id="successDate"></span></p>
+            <p><strong>Время:</strong> <span id="successTime"></span></p>
+        </div>
+
+        <p class="success-note">
+            Будем рады видеть вас в Beauty Studio!
+        </p>
+
+        <button class="success-ok" id="successOk" type="button">
+            Отлично!
+        </button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+>>>>>>> 2cb5d1db76126a6f352f5cc034fd3dd2d769a379
